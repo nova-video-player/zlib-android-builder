@@ -18,7 +18,7 @@ if [ ! -d "zlib" ]
 then
   git clone https://github.com/madler/zlib.git
   cd zlib
-  git checkout v1.3.2
+  git checkout v1.4
   cd ..
 fi
 
